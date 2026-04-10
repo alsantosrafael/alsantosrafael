@@ -10,7 +10,7 @@
 
 I’m a Senior Software Engineer with 5+ years of experience building scalable, resilient systems for fintech, banking, and digital platforms. I thrive on solving complex problems, leading teams, and driving innovation—whether it’s optimizing distributed architectures, modernizing legacy systems, or mentoring the next generation of engineers.
 
-- 🏦 **Current:** Senior Software Engineer @ PagBank (Digital Bank)
+- 🏦 **Current:** Senior Software Engineer @ [NtConsult](https://ntconsultcorp.com/) (Contracting to [Globo](https://www.globo.com/))
 - 🏆 **Awards:** 2nd place, PagBank Hackathon (AI-Driven CI/CD); 2nd place, FIAP Startup Competition
 - 🌍 **Languages:** English (C1), German (C1), Portuguese (Native)
 - 🎓 **Education:** MBA in Software Engineering (FIAP), BSc. in Electrical Engineering (CEFET-MG), International Studies (FAU Erlangen, Germany)
@@ -21,7 +21,7 @@ I’m a Senior Software Engineer with 5+ years of experience building scalable, 
 ## 🛠️ Tech Stack & Specialties
 
 **Languages & Frameworks:**  
-Java (8–21), Kotlin, Python, TypeScript, React, Spring Boot, React Native, FastAPI
+Java (8–21), Kotlin, Python, TypeScript, Spring Boot, Quarkus, NextJS & React, FastAPI
 
 **Cloud & DevOps:**  
 AWS (SNS, SQS, S3, EC2, EKS, CloudWatch), Docker, Kubernetes, Terraform, Jenkins
