@@ -8,7 +8,7 @@
 
 ## 🚀 About Me
 
-I’m a Senior Software Engineer with 5+ years of experience building scalable, resilient systems for fintech, banking, and digital platforms. I thrive on solving complex problems, leading teams, and driving innovation—whether it’s optimizing distributed architectures, modernizing legacy systems, or mentoring the next generation of engineers.
+I’m a Senior Software Engineer with 6+ years of experience building scalable, resilient systems for fintech, banking, and digital platforms. I thrive on solving complex problems, leading teams, and driving innovation—whether it’s optimizing distributed architectures, modernizing legacy systems, or mentoring the next generation of engineers.
 
 - 🏦 **Current:** Senior Software Engineer @ [NtConsult](https://ntconsultcorp.com/) (Contracting to [Globo](https://www.globo.com/))
 - 🏆 **Awards:** 2nd place, PagBank Hackathon (AI-Driven CI/CD); 2nd place, FIAP Startup Competition
